@@ -1,0 +1,18 @@
+@import url("https://fonts.cdnfonts.com/css/neue-haas-grotesk-display-pro");
+@import "tailwindcss";
+
+@theme {
+  --color-blue: #0154aa;
+  --color-light-gray: #585d6e;
+  --color-gray: #737a91;
+  --color-dark-gray: #333333;
+  --color-soft-white: #f4f4f4;
+  --color-hard-white: #f6f9ff;
+}
+
+body {
+  font-family: "Neue Haas Grotesk Display Pro", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}

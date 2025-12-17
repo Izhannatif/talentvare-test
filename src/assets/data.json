@@ -1,0 +1,277 @@
+{
+  
+  "user": {
+    "name": "Albert Flores",
+    "role": "Senior Product Designer | UI/UX Designer | Graphic Designer | Web Designer",
+    "location": "Clinton, Maryland",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
+    "banner": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80"
+  },
+
+  "stats": [
+    { "label": "Profile Visitors", "value": 140 },
+    { "label": "Resume Viewers", "value": 20 },
+    { "label": "My Jobs", "value": 12 }
+  ],
+
+  "tags": ["Frontend", "Backend", "Graphic Designer", "UI/UX"],
+
+  "featuredJobs": [
+    {
+      "id": 1,
+      "role": "Senior UI/UX Designer",
+      "company": "Microsoft",
+      "logo": "https://www.svgrepo.com/show/448240/microsoft-teams.svg",
+      "location": "Seattle, USA (Remote)",
+      "postedTime": "1 day ago",
+      "applicants": 22,
+      "promoted": true
+    },
+    {
+      "id": 2,
+      "role": "Product Designer",
+      "company": "Figma",
+      "logo": "https://www.svgrepo.com/show/354987/figma.svg",
+      "location": "San Francisco, USA (Hybrid)",
+      "postedTime": "2 days ago",
+      "applicants": 34,
+      "promoted": true
+    },
+    {
+      "id": 3,
+      "role": "UX Designer",
+      "company": "Google",
+      "logo": "https://www.svgrepo.com/show/475656/google-color.svg",
+      "location": "New York, USA",
+      "postedTime": "3 days ago",
+      "applicants": 18,
+      "promoted": true
+    },
+    {
+      "id": 4,
+      "role": "Lead Product Designer",
+      "company": "Airbnb",
+      "logo": "https://www.svgrepo.com/show/452152/airbnb.svg",
+      "location": "California, USA",
+      "postedTime": "4 days ago",
+      "applicants": 27,
+      "promoted": true
+    },
+    {
+      "id": 5,
+      "role": "UI Designer",
+      "company": "Apple",
+      "logo": "https://www.svgrepo.com/show/511330/apple-173.svg",
+      "location": "Austin, USA",
+      "postedTime": "5 days ago",
+      "applicants": 41,
+      "promoted": true
+    }
+  ],
+
+  "recommendedJobs": [
+    {
+      "id": 101,
+      "role": "UI Designer",
+      "company": "Dribbble",
+      "logo": "https://www.svgrepo.com/show/343549/dribble-network-communication-internet-interaction.svg",
+      "location": "Remote",
+      "postedTime": "1 day ago",
+      "applicants": 12,
+      "promoted": false
+    },
+    {
+      "id": 102,
+      "role": "Frontend Designer",
+      "company": "Stripe",
+      "logo": "https://www.svgrepo.com/show/452108/stripe.svg",
+      "location": "Dublin, Ireland",
+      "postedTime": "2 days ago",
+      "applicants": 29,
+      "promoted": false
+    },
+    {
+      "id": 103,
+      "role": "Product Designer",
+      "company": "Notion",
+      "logo": "https://www.svgrepo.com/show/342071/notion.svg",
+      "location": "Remote",
+      "postedTime": "3 days ago",
+      "applicants": 41,
+      "promoted": false
+    },
+    {
+      "id": 104,
+      "role": "UX Engineer",
+      "company": "Shopify",
+      "logo": "https://www.svgrepo.com/show/354341/shopify.svg",
+      "location": "Remote",
+      "postedTime": "3 days ago",
+      "applicants": 19,
+      "promoted": false
+    },
+    {
+      "id": 105,
+      "role": "Visual Designer",
+      "company": "Behance",
+      "logo": "https://www.svgrepo.com/show/475632/behance-color.svg",
+      "location": "Berlin, Germany",
+      "postedTime": "4 days ago",
+      "applicants": 15,
+      "promoted": false
+    },
+    {
+      "id": 106,
+      "role": "UX Designer",
+      "company": "Adobe",
+      "logo": "https://www.svgrepo.com/show/452148/adobe-creative-cloud.svg",
+      "location": "San Jose, USA",
+      "postedTime": "4 days ago",
+      "applicants": 38,
+      "promoted": false
+    },
+    {
+      "id": 107,
+      "role": "Product Designer",
+      "company": "Slack",
+      "logo": "https://www.svgrepo.com/show/452102/slack.svg",
+      "location": "Remote",
+      "postedTime": "5 days ago",
+      "applicants": 24,
+      "promoted": false
+    },
+    {
+      "id": 108,
+      "role": "UI/UX Designer",
+      "company": "Spotify",
+      "logo": "https://www.svgrepo.com/show/475684/spotify-color.svg",
+      "location": "Stockholm, Sweden",
+      "postedTime": "6 days ago",
+      "applicants": 31,
+      "promoted": false
+    },
+    {
+      "id": 109,
+      "role": "UX Researcher",
+      "company": "Meta",
+      "logo": "https://www.svgrepo.com/show/431792/meta.svg",
+      "location": "Menlo Park, USA",
+      "postedTime": "1 week ago",
+      "applicants": 46,
+      "promoted": false
+    },
+    {
+      "id": 110,
+      "role": "Interaction Designer",
+      "company": "Netflix",
+      "logo": "https://www.svgrepo.com/show/303341/netflix-1-logo.svg",
+      "location": "Los Angeles, USA",
+      "postedTime": "1 week ago",
+      "applicants": 28,
+      "promoted": false
+    }
+  ],
+
+  "latestJobs": [
+    {
+      "id": 201,
+      "role": "Junior UI Designer",
+      "company": "Canva",
+      "logo": "https://www.svgrepo.com/show/341669/canva.svg",
+      "location": "Sydney, Australia",
+      "postedTime": "5 hours ago",
+      "applicants": 9,
+      "promoted": false
+    },
+    {
+      "id": 202,
+      "role": "UX Designer",
+      "company": "Atlassian",
+      "logo": "https://www.svgrepo.com/show/353428/atlassian.svg",
+      "location": "Remote",
+      "postedTime": "10 hours ago",
+      "applicants": 14,
+      "promoted": false
+    },
+    {
+      "id": 203,
+      "role": "Product Designer",
+      "company": "Zoom",
+      "logo": "https://www.svgrepo.com/show/473503/zoom.svg",
+      "location": "San Jose, USA",
+      "postedTime": "1 day ago",
+      "applicants": 21,
+      "promoted": false
+    },
+    {
+      "id": 204,
+      "role": "Visual Designer",
+      "company": "Pinterest",
+      "logo": "https://www.svgrepo.com/show/475670/pinterest-color.svg",
+      "location": "Remote",
+      "postedTime": "1 day ago",
+      "applicants": 17,
+      "promoted": false
+    },
+    {
+      "id": 205,
+      "role": "UX Designer",
+      "company": "Dropbox",
+      "logo": "https://www.svgrepo.com/show/475645/dropbox-color.svg",
+      "location": "Remote",
+      "postedTime": "2 days ago",
+      "applicants": 26,
+      "promoted": false
+    },
+    {
+      "id": 206,
+      "role": "UI Designer",
+      "company": "Twitter",
+      "logo": "https://www.svgrepo.com/show/475689/twitter-color.svg",
+      "location": "Remote",
+      "postedTime": "2 days ago",
+      "applicants": 33,
+      "promoted": false
+    },
+    {
+      "id": 207,
+      "role": "Product Designer",
+      "company": "LinkedIn",
+      "logo": "https://www.svgrepo.com/show/475661/linkedin-color.svg",
+      "location": "Sunnyvale, USA",
+      "postedTime": "3 days ago",
+      "applicants": 19,
+      "promoted": false
+    },
+    {
+      "id": 208,
+      "role": "UX Designer",
+      "company": "Salesforce",
+      "logo": "https://www.svgrepo.com/show/354306/salesforce.svg",
+      "location": "San Francisco, USA",
+      "postedTime": "3 days ago",
+      "applicants": 22,
+      "promoted": false
+    },
+    {
+      "id": 209,
+      "role": "Interaction Designer",
+      "company": "PayPal",
+      "logo": "https://www.svgrepo.com/show/452082/paypal.svg",
+      "location": "Remote",
+      "postedTime": "4 days ago",
+      "applicants": 18,
+      "promoted": false
+    },
+    {
+      "id": 210,
+      "role": "UX/UI Designer",
+      "company": "Uber",
+      "logo": "https://www.svgrepo.com/show/342322/uber.svg",
+      "location": "New York, USA",
+      "postedTime": "4 days ago",
+      "applicants": 25,
+      "promoted": false
+    }
+  ]
+}
